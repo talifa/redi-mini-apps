@@ -1,5 +1,7 @@
 node_modules/
 dist/
+jokes/node_modules/
+jokes/dist/
 breaks/node_modules/
 breaks/dist/
 medical/node_modules/
