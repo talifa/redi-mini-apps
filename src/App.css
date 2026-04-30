@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #edddd4;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px 100px;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+  position: relative;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  background: #e0e0e0;
+  border-radius: 30px;
+  padding: 4px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 26px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  color: #555;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tab.active {
+  background: #595cdd;
+  color: white;
+}
+
+/* Jokes list */
+.jokes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  margin-top: 40px;
+  font-size: 15px;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 18px 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.card-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.card-content {
+  flex: 1;
+}
+
+.category {
+  font-size: 13px;
+  color: #999;
+  display: block;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+
+.setup {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.punchline {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.show-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 18px;
+  border: 1.5px solid #595cdd;
+  border-radius: 20px;
+  background: white;
+  color: #595cdd;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.show-btn:hover {
+  background: #f0f0ff;
+}
+
+.bookmark-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px;
+  flex-shrink: 0;
+  line-height: 0;
+  margin-top: 2px;
+}
+
+.bookmark-btn:hover {
+  opacity: 0.7;
+}
+
+/* Refresh button */
+.refresh-btn {
+  position: fixed;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #595cdd;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(89,92,221,0.4);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.refresh-btn:hover {
+  transform: translateX(-50%) scale(1.07);
+  box-shadow: 0 6px 18px rgba(89,92,221,0.5);
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

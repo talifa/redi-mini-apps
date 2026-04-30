@@ -1,0 +1,369 @@
+/* ── Root ── */
+.app {
+  min-height: 100vh;
+  background: #f0ece8;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.app-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #888;
+}
+
+.app-loading.error { color: #c00; }
+
+.card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.09);
+  width: 100%;
+  max-width: 680px;
+  padding: 36px 40px 40px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Progress bar ── */
+.progress-bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 32px;
+}
+
+.progress-segment {
+  flex: 1;
+  height: 5px;
+  border-radius: 3px;
+  background: #e0e0e0;
+  transition: background 0.2s;
+}
+
+.progress-segment.filled { background: #88c3bb; }
+
+/* ── Select screen ── */
+.select-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 56px 16px;
+  background: #f0ece8;
+}
+
+.select-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.select-pill {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.select-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.select-header p {
+  font-size: 15px;
+  color: #888;
+}
+
+.select-list {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.select-empty { color: #999; text-align: center; padding: 20px; }
+
+.select-item {
+  background: white;
+  border: none;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+  text-align: left;
+  transition: box-shadow 0.15s, transform 0.1s;
+}
+
+.select-item:hover {
+  box-shadow: 0 4px 14px rgba(136,195,187,0.35);
+  transform: translateY(-1px);
+}
+
+.select-item-title {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+}
+
+.select-item-status {
+  font-size: 12px;
+  color: #aaa;
+  text-transform: capitalize;
+}
+
+.select-arrow {
+  font-size: 20px;
+  color: #88c3bb;
+  font-weight: 600;
+}
+
+/* ── Intro screen ── */
+.intro-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.intro-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+}
+
+.intro-subtitle {
+  font-size: 14px;
+  color: #888;
+  max-width: 300px;
+}
+
+.intro-illustration {
+  font-size: 64px;
+  line-height: 1;
+  margin: 8px 0;
+}
+
+/* ── Group screen ── */
+.group-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.group-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.group-instruction {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.group-questions {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+/* ── Question items ── */
+.question-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: start;
+  gap: 12px;
+}
+
+.question-label {
+  font-size: 14px;
+  color: #555;
+  padding-top: 8px;
+}
+
+.question-input {
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #222;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.15s;
+}
+
+.question-input:focus { border-color: #88c3bb; }
+
+.question-input--short { max-width: 160px; }
+
+.question-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 6px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  accent-color: #88c3bb;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.question-display {
+  font-size: 13px;
+  color: #777;
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.question-group { margin-bottom: 8px; }
+.question-group-label { font-size: 13px; font-weight: 600; color: #888; margin-bottom: 10px; }
+
+/* ── Matrix table ── */
+.matrix-wrap {
+  flex: 1;
+  overflow-x: auto;
+  margin-bottom: 28px;
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.matrix-table thead tr {
+  border-bottom: 1.5px solid #eee;
+}
+
+.matrix-question-col { width: 40%; }
+
+.matrix-option-col {
+  text-align: center;
+  padding: 8px 6px;
+  font-weight: 600;
+  color: #88c3bb;
+  font-size: 12px;
+}
+
+.matrix-question-text {
+  padding: 10px 0;
+  color: #444;
+  font-size: 13px;
+  border-bottom: 1px solid #f2f2f2;
+  vertical-align: middle;
+}
+
+.matrix-radio-cell {
+  text-align: center;
+  border-bottom: 1px solid #f2f2f2;
+  vertical-align: middle;
+}
+
+.matrix-radio-cell input[type="radio"] {
+  accent-color: #88c3bb;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ── Navigation ── */
+.group-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  background: #88c3bb;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 11px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-primary:hover { opacity: 0.88; }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-secondary {
+  background: white;
+  color: #666;
+  border: 1.5px solid #ccc;
+  border-radius: 24px;
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.btn-secondary:hover { border-color: #88c3bb; color: #88c3bb; }
+
+/* ── Completion screen ── */
+.completion-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.completion-icon { font-size: 60px; line-height: 1; }
+
+.completion-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222;
+  max-width: 340px;
+}
+
+.completion-text {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.7;
+  max-width: 300px;
+}

@@ -1,0 +1,289 @@
+/* ── Layout ── */
+.app {
+  min-height: 100vh;
+  background: #f0ece8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.screen {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ── Start Screen ── */
+.start-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.start-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #e8e4e0;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.start-circle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 22px rgba(118,196,203,0.35);
+}
+
+.start-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #444;
+}
+
+/* ── Player Modal ── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: white;
+  border-radius: 20px;
+  padding: 32px 28px 28px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #aaa;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-close:hover { color: #555; }
+
+.modal-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.modal-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 28px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.modal-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.modal-btn.filled {
+  background: #76c4cb;
+  color: white;
+  border: none;
+}
+
+.modal-btn.outlined {
+  background: white;
+  color: #333;
+  border: 1.5px solid #ccc;
+}
+
+.modal-btn.filled:hover { opacity: 0.88; }
+.modal-btn.outlined:hover { border-color: #76c4cb; color: #76c4cb; }
+
+/* ── Activity Screen ── */
+.activity-screen {
+  display: flex;
+  justify-content: center;
+}
+
+.activity-card {
+  background: white;
+  border-radius: 24px;
+  padding: 36px 28px 28px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.activity-accent {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: #76c4cb;
+  opacity: 0.7;
+}
+
+.loading-text {
+  color: #999;
+  font-size: 15px;
+  padding: 40px 0;
+}
+
+.activity-subtitle {
+  font-size: 13px;
+  color: #999;
+  text-align: center;
+  z-index: 1;
+}
+
+.activity-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+  line-height: 1.3;
+  z-index: 1;
+}
+
+.activity-emoji {
+  font-size: 52px;
+  line-height: 1;
+}
+
+/* Timer */
+.timer-block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.timer-bar-wrap {
+  width: 100%;
+  height: 6px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.timer-bar {
+  height: 100%;
+  background: #76c4cb;
+  border-radius: 4px;
+  transition: width 1s linear;
+}
+
+.timer-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #76c4cb;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Meta tags */
+.activity-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tag {
+  background: #f0fafb;
+  color: #76c4cb;
+  border: 1px solid #d0eef0;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* ── Outline button (shared) ── */
+.outline-btn {
+  padding: 12px 28px;
+  border: 1.5px solid #ccc;
+  border-radius: 28px;
+  background: white;
+  color: #555;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  margin-top: 4px;
+}
+
+.outline-btn:hover {
+  border-color: #76c4cb;
+  color: #76c4cb;
+}
+
+.outline-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ── Well Done Screen ── */
+.welldone-screen {
+  display: flex;
+  justify-content: center;
+}
+
+.welldone-card {
+  background: white;
+  border-radius: 24px;
+  padding: 48px 28px 36px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.welldone-icon {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.welldone-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+}
+
+.welldone-text {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.7;
+  max-width: 260px;
+}
